@@ -5,7 +5,7 @@ package org.yourcompany.yourproject;
 
 public class App {
     public String getGreeting() {
-        return "Popa Malenkiy World!";
+        return "Popa Bolshaya World!";
     }
 
     public static void main(String[] args) {
